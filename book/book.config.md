@@ -22,7 +22,7 @@ Fill this in before running any agent. Every agent reads this file first — if 
 | Publishing route | [e.g. Amazon KDP ebook + paperback, traditional, other] |
 | Target category | [proposed category/genre] |
 | Launch date target | [date, if any] |
-| Source material | [Yes/No — if yes, point to where raw drafts live, e.g. `book/source/`, and note that chapters should be *consolidated* from source rather than drafted fresh] |
+| Source material | Yes. The author's full manuscript (*Spatial Narrative V25*, ~101k words) lives in `book/source/spatial-narrative-v25.md`; `book/source/README.md` maps every chapter to its line ranges. Chapters are *consolidated* from source, not drafted fresh. |
 
 ## Hard rules for all agents
 
