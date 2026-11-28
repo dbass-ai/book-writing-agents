@@ -36,7 +36,18 @@ Fill this in before running any agent. Every agent reads this file first — if 
 4. Spelling and punctuation conventions: [fill in — e.g. American/British spelling, Oxford comma yes/no].
 5. If the book makes metaphysical, traditional, religious, or otherwise unfalsifiable claims,
    write them as what a tradition holds or what a text says — never presented as established fact.
-6. [Add project-specific rules here as they come up — tone bans, banned phrases, structural
+6. **Google Drive review folders.** Every chapter's review copies go to the author's Google
+   Drive, folder `Book Manuscript/`:
+   - `1 - Work in Progress/` gets the output of each stage (draft, story pass, dev edit plus
+     memo, copy edit plus change log) as a Google Doc named `chNN - <stage> - <YYYY-MM-DD>`,
+     so the author can review and comment.
+   - `2 - Approved/` holds only chapters the author has explicitly approved, as
+     `chNN - <chapter title> - APPROVED`. A chapter goes here only when the author says so in
+     conversation, all its cut-list rows are decided, and it has no outstanding flags. Approved
+     and in-progress versions never share a folder.
+   The subagents have no Drive access, so the orchestrator uploads after each stage. Folder IDs
+   are in `book/memory/knowledge-notes/google-drive.md`.
+7. [Add project-specific rules here as they come up — tone bans, banned phrases, structural
    requirements, etc. Keep numbering going.]
 
 ## Author sign-off (recommended, matching the original pipeline)

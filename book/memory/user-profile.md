@@ -14,5 +14,11 @@ infers goes under "Proposed" until the author confirms it.
 
 - [fill in as patterns emerge — sentence rhythm, recurring images, vocabulary, what to avoid]
 
+## Decisions log
+
+- 2026-11-28: Every chapter's work in progress goes to Google Drive `Book Manuscript/1 - Work in Progress`.
+  Approved chapters go to a separate folder, `Book Manuscript/2 - Approved`, and only on the author's explicit approval.
+  (Config rule 6.)
+
 ## Proposed (agents add here; author confirms or strikes)
 

@@ -29,6 +29,7 @@ for reference; the agents already embed them, so you never paste a prompt by han
 /write-book all-chapters           # `chapter` for every chapter, in order, one at a time
 /write-book marketing              # stage 6: titles, cover, blurb, KDP copy, bio, TOC -> book-marketer
 /write-book launch                 # stage 7: KDP + launch plan             -> launch-strategist
+/write-book approve <N>            # author approves N -> upload final to Drive "2 - Approved"
 /write-book build                  # concatenate finals into book/05-final/manuscript.md
 ```
 
@@ -59,10 +60,21 @@ for reference; the agents already embed them, so you never paste a prompt by han
    agent's own notes as extra instruction rather than accepting it).
 6. Check the agent logged itself (`tail book/memory/conversation-history.md`) and updated the
    chapter card. If it did not, log on its behalf from its report and note that it failed to.
+6a. **Drive sync (config rule 6).** After every stage that writes chapter text (draft,
+   consolidate, story, devedit, factcheck, copyedit, tone), upload the output file, plus the
+   memo, change log, or cut list if there is one, to the Drive folder `Book Manuscript/1 - Work
+   in Progress` as a Google Doc titled `chNN - <stage> - <YYYY-MM-DD>`. Use `create_file` with
+   `textContent` and `contentMimeType: text/markdown`. Folder IDs are in
+   `book/memory/knowledge-notes/google-drive.md`. Put the Doc link in the report to the author.
+   Never upload to `2 - Approved` on your own: a chapter goes there only after the author
+   explicitly approves it in conversation, every cut-list row is decided, and the final has no
+   flags. Then upload `book/05-final/chNN.md` as `chNN - <title> - APPROVED`, record the
+   approval in `user-profile.md` and the history, and mark Final in the Book Bible. Older
+   work-in-progress Docs stay where they are.
 7. When the author states a preference or makes a decision in conversation, record it in
    `book/memory/user-profile.md` (Decisions log or Proposed) and log it. Agents cannot hear the
    author; you are the only one who can.
-8. Report to the user: file written, word count, outstanding flags (`[UNVERIFIED]`,
+8. Report to the user: file written, Drive link to the work-in-progress Doc, word count, outstanding flags (`[UNVERIFIED]`,
    `[AUTHOR STORY NEEDED]`, `[DEV EDIT]`, `[RESEARCH NEEDED]`), any questions for the author
    the agent raised, the number of rows awaiting the author's decision in
    `book/03-drafts/chNN-cut-list.md`, and the next command. A chapter with undecided cut-list
@@ -88,6 +100,12 @@ check because the draft "looks fine": the story pass is where fabricated example
 Introduction first, then 01 through the last numbered chapter in order, then conclusion. Never out of order; each
 writer reads the previous chapter's ending. Stop and report after each chapter so the user
 can redirect. Do not attempt all fourteen in one turn.
+
+## `approve <N>`
+
+When the author approves chapter N: check that `book/05-final/chNN.md` exists, has no flags,
+and its cut list has no undecided rows. If any check fails, tell them what blocks approval.
+Otherwise upload it to `Book Manuscript/2 - Approved` as described in step 6a.
 
 ## `build`
 
