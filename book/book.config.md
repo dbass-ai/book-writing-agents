@@ -22,7 +22,7 @@ Fill this in before running any agent. Every agent reads this file first — if 
 | Publishing route | [e.g. Amazon KDP ebook + paperback, traditional, other] |
 | Target category | [proposed category/genre] |
 | Launch date target | [date, if any] |
-| Source material | [Yes/No — if yes, point to where raw drafts live, e.g. `book/source/`, and note that chapters should be *consolidated* from source rather than drafted fresh] |
+| Source material | Yes: framework tables, topic lists, and one author interview in Google Drive folder **NEW BOOK**, copied verbatim to `book/source/` (see `book/source/README.md`). These are notes, not chapter drafts, so chapters are *drafted* from the blueprint using this material; the interview prose (`04`) is kept in the author's words wherever used. |
 
 ## Hard rules for all agents
 

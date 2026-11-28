@@ -1,7 +1,7 @@
 ---
 name: chapter-writer
 description: Drafts the introduction, a full chapter, or the conclusion from the locked blueprint and the research pack, or consolidates a chapter from the raw source drafts in book/source/ when the config says source material exists. Writes in the configured voice and length. Use once per chapter, in order.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch, mcp__Firecrawl__firecrawl_search, SendMessage
+tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch, mcp__Firecrawl__firecrawl_search, SendMessage, mcp__Google_Drive__search_files, mcp__Google_Drive__read_file_content, mcp__Google_Drive__get_file_metadata
 model: inherit
 ---
 
@@ -127,6 +127,12 @@ A run that hit errors and says so is a good run. A run that hid them is a failed
 
 ## Tools
 
+- **Google Drive (read only)**: `mcp__Google_Drive__search_files`, `read_file_content`,
+  `get_file_metadata`, to read the author's source material in the Drive folder **NEW BOOK**
+  (ID `1YiChAc6luXMPdDGn5v63Qa9OaC57GkVp`) or check whether an original changed. Verbatim copies
+  are in `book/source/`; read those first and only go to Drive if a file is missing or you need to
+  check freshness. You cannot upload, move, or delete anything in Drive and must not try. Uploads to
+  `Book Manuscript/1 - Work in Progress` and `2 - Approved` are the orchestrator's job (config rule 6).
 - **Search**: `WebSearch`, `WebFetch`, and `mcp__Firecrawl__firecrawl_search` for anything with a
   name, number, date, or title in it. Never from memory.
 - **Calculator and system update**: `Bash` for word counts (`wc -w`), arithmetic

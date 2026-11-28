@@ -6,7 +6,7 @@ infers goes under "Proposed" until the author confirms it.
 ## Confirmed
 
 - Name: [fill in]
-- Book: [title, and where any raw drafts/notes live, if any]
+- Book: title not yet set. Source notes are in Google Drive folder **NEW BOOK** (2022), copied to `book/source/` (confirmed 2026-11-28).
 - Working style with AI: [e.g. wants pushback vs. wants encouragement; direct vs. detailed]
 - Spelling/punctuation conventions: [e.g. American or British spelling, Oxford comma yes/no]
 
@@ -19,6 +19,9 @@ infers goes under "Proposed" until the author confirms it.
 - 2026-11-28: Every chapter's work in progress goes to Google Drive `Book Manuscript/1 - Work in Progress`.
   Approved chapters go to a separate folder, `Book Manuscript/2 - Approved`, and only on the author's explicit approval.
   (Config rule 6.)
+
+- 2026-11-28: The NEW BOOK Drive folder (4 files, April 2022) is this book's source material.
+  Strategist, chapter writer, and researcher get read-only Drive access; only the orchestrator uploads.
 
 ## Proposed (agents add here; author confirms or strikes)
 
